@@ -1,0 +1,6 @@
+2026-08-04 21:20:28.220944 | Felix | tomato tin | 9 + 1 = 10 | 
+2026-08-04 21:20:35.832668 | Felix | tomato tin | 9 + 1 = 10 | 
+2026-08-04 22:36:49.286629 | Felix | rice | 4 + 1 = 5 | 
+2026-08-04 22:36:57.878616 | Felix | rice | 4 + 1 = 5 | hiiii
+2026-08-04 23:16:59.778150 | Felix | Aku | [{'name': 'beans', 'has_qty': False, 'qty': 1, 'extra_qty': 0, 'has_cat': True, 'category': 'Food', 'price': 80000.0}] | Total: 80000.0
+2026-08-05 16:00:59.865843 | Felix | ['0ac1cd6f-08ea-4593-a5c6-92be7ac08863', 'b44af38c-d431-4547-8793-d7ca23b3a51f']
