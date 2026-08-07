@@ -4,7 +4,7 @@ import uuid
 
 st.set_page_config(page_title="Mummy Ada Food Ban", page_icon="🛒", layout="centered")
 
-# Moving text
+# let's move text
 st.markdown("""
 <style>
 .marquee { width: 100%; background: #ff6f00; color: white; padding: 10px 0; font-weight: bold; font-size: 18px; white-space: nowrap; overflow: hidden; border-radius: 8px; }
@@ -44,14 +44,14 @@ with c2:
     if st.button("Exit"):
         satisfaction_popup()
 
-# --- CUSTOMER ---
+# -CUSTOMER -
 customer_name = st.text_input("Your Name", key="cust_name", placeholder="e.g. Shakespeare Nwodo")
 address = st.text_area("Delivery Address", key="cust_address", placeholder="e.g. 12 Allen Avenue, Ikeja, Lagos")
 
 st.divider()
 st.subheader("Items Needed")
 
-# --- ITEMS LOOP - FIXED ---
+# - ITEMS LOOP - FIXED -
 # We loop over a COPY of the list so removing doesn't break it
 for idx, item_id in enumerate(list(st.session_state.cart)):
     with st.container(border=True):
